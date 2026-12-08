@@ -1,0 +1,18 @@
+{"ensure":[
+ {"name":"none_up"},
+ {"name":"all_up","up":["ok","ok","ok"]},
+ {"name":"only_proxy_up","up":["ok",null,null]},
+ {"name":"only_shim_up","up":[null,null,"ok"]},
+ {"name":"throttle_and_shim_up","up":[null,"ok","ok"]},
+ {"name":"shim_hangs","up":["ok","ok","hang"]},
+ {"name":"worker_locked","up":["ok","ok","ok"],"worker_locked":true},
+ {"name":"worker_not_executable","up":["ok","ok","ok"],"worker_not_exec":true},
+ {"name":"no_logs_dir","up":["ok","ok","ok"],"no_logs":true},
+ {"name":"no_jobs_dir","up":["ok","ok","ok"],"no_jobs":true}
+],"keeper":[
+ {"name":"tunnel_up","tunnel_up":true,"run_s":4},
+ {"name":"start_ok","ssh":"ok","run_s":4},
+ {"name":"start_fails","ssh":"fail","run_s":7},
+ {"name":"restart_after_drop","ssh":"ok","run_s":6.5,"kill_ssh_at":2.6},
+ {"name":"lock_held","locked":true,"run_s":2}
+]}

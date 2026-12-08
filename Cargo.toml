@@ -1,0 +1,10 @@
+[package]
+name = "hermes-ensure"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.89"
+license = "MIT"
+description = "Keeps a few local helper services and an SSH tunnel alive (Rust port of two Bash supervisor scripts)"
+
+[profile.dev]
+opt-level = 2

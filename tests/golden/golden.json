@@ -1,0 +1,194 @@
+{
+ "ensure:all_up": {
+  "lock_files": [
+   ".worker.lock"
+  ],
+  "rc": 0,
+  "rec": {
+   "keeper.txt": "argv: \nnice: 10\nsession_leader: yes\nfd0: /dev/null\nfd1: <H>/rec/keeper.txt\nfd2: /dev/null\nSigIgn:\t0000000000000007\n",
+   "worker.txt": "argv: \nnice: 15\nsession_leader: yes\nfd0: /dev/null\nfd1: <H>/rec/worker.txt\nfd2: <H>/logs/worker.log\nSigIgn:\t0000000000000007\n"
+  },
+  "slow": false,
+  "stdout": "",
+  "worker_log": "w-out\nw-err\n"
+ },
+ "ensure:no_jobs_dir": {
+  "lock_files": null,
+  "rc": 0,
+  "rec": {
+   "keeper.txt": "argv: \nnice: 10\nsession_leader: yes\nfd0: /dev/null\nfd1: <H>/rec/keeper.txt\nfd2: /dev/null\nSigIgn:\t0000000000000007\n"
+  },
+  "slow": false,
+  "stdout": "",
+  "worker_log": null
+ },
+ "ensure:no_logs_dir": {
+  "lock_files": [
+   ".worker.lock"
+  ],
+  "rc": 0,
+  "rec": {
+   "keeper.txt": "argv: \nnice: 10\nsession_leader: yes\nfd0: /dev/null\nfd1: <H>/rec/keeper.txt\nfd2: /dev/null\nSigIgn:\t0000000000000007\n"
+  },
+  "slow": false,
+  "stdout": "",
+  "worker_log": null
+ },
+ "ensure:none_up": {
+  "lock_files": [
+   ".worker.lock"
+  ],
+  "rc": 0,
+  "rec": {
+   "keeper.txt": "argv: \nnice: 10\nsession_leader: yes\nfd0: /dev/null\nfd1: <H>/rec/keeper.txt\nfd2: /dev/null\nSigIgn:\t0000000000000007\n",
+   "keyless-proxy.py.txt": "argv: <D>/H/bin/keyless-proxy.py\nnice: 10\nsession_leader: yes\nfd0: /dev/null\nfd1: <H>/rec/keyless-proxy.py.txt\nfd2: /dev/null\nSigIgn:\t0000000000000007\n",
+   "ovh-research-shim.py.txt": "argv: <D>/H/bin/ovh-research-shim.py\nnice: 10\nsession_leader: yes\nfd0: /dev/null\nfd1: <H>/rec/ovh-research-shim.py.txt\nfd2: /dev/null\nSigIgn:\t0000000000000007\n",
+   "ovh-research-throttle.py.txt": "argv: <D>/H/bin/ovh-research-throttle.py\nnice: 10\nsession_leader: yes\nfd0: /dev/null\nfd1: <H>/rec/ovh-research-throttle.py.txt\nfd2: /dev/null\nSigIgn:\t0000000000000007\n",
+   "worker.txt": "argv: \nnice: 15\nsession_leader: yes\nfd0: /dev/null\nfd1: <H>/rec/worker.txt\nfd2: <H>/logs/worker.log\nSigIgn:\t0000000000000007\n"
+  },
+  "slow": false,
+  "stdout": "",
+  "worker_log": "w-out\nw-err\n"
+ },
+ "ensure:only_proxy_up": {
+  "lock_files": [
+   ".worker.lock"
+  ],
+  "rc": 0,
+  "rec": {
+   "keeper.txt": "argv: \nnice: 10\nsession_leader: yes\nfd0: /dev/null\nfd1: <H>/rec/keeper.txt\nfd2: /dev/null\nSigIgn:\t0000000000000007\n",
+   "ovh-research-shim.py.txt": "argv: <D>/H/bin/ovh-research-shim.py\nnice: 10\nsession_leader: yes\nfd0: /dev/null\nfd1: <H>/rec/ovh-research-shim.py.txt\nfd2: /dev/null\nSigIgn:\t0000000000000007\n",
+   "ovh-research-throttle.py.txt": "argv: <D>/H/bin/ovh-research-throttle.py\nnice: 10\nsession_leader: yes\nfd0: /dev/null\nfd1: <H>/rec/ovh-research-throttle.py.txt\nfd2: /dev/null\nSigIgn:\t0000000000000007\n",
+   "worker.txt": "argv: \nnice: 15\nsession_leader: yes\nfd0: /dev/null\nfd1: <H>/rec/worker.txt\nfd2: <H>/logs/worker.log\nSigIgn:\t0000000000000007\n"
+  },
+  "slow": false,
+  "stdout": "",
+  "worker_log": "w-out\nw-err\n"
+ },
+ "ensure:only_shim_up": {
+  "lock_files": [
+   ".worker.lock"
+  ],
+  "rc": 0,
+  "rec": {
+   "keeper.txt": "argv: \nnice: 10\nsession_leader: yes\nfd0: /dev/null\nfd1: <H>/rec/keeper.txt\nfd2: /dev/null\nSigIgn:\t0000000000000007\n",
+   "keyless-proxy.py.txt": "argv: <D>/H/bin/keyless-proxy.py\nnice: 10\nsession_leader: yes\nfd0: /dev/null\nfd1: <H>/rec/keyless-proxy.py.txt\nfd2: /dev/null\nSigIgn:\t0000000000000007\n",
+   "ovh-research-throttle.py.txt": "argv: <D>/H/bin/ovh-research-throttle.py\nnice: 10\nsession_leader: yes\nfd0: /dev/null\nfd1: <H>/rec/ovh-research-throttle.py.txt\nfd2: /dev/null\nSigIgn:\t0000000000000007\n",
+   "worker.txt": "argv: \nnice: 15\nsession_leader: yes\nfd0: /dev/null\nfd1: <H>/rec/worker.txt\nfd2: <H>/logs/worker.log\nSigIgn:\t0000000000000007\n"
+  },
+  "slow": false,
+  "stdout": "",
+  "worker_log": "w-out\nw-err\n"
+ },
+ "ensure:shim_hangs": {
+  "lock_files": [
+   ".worker.lock"
+  ],
+  "rc": 0,
+  "rec": {
+   "keeper.txt": "argv: \nnice: 10\nsession_leader: yes\nfd0: /dev/null\nfd1: <H>/rec/keeper.txt\nfd2: /dev/null\nSigIgn:\t0000000000000007\n",
+   "ovh-research-shim.py.txt": "argv: <D>/H/bin/ovh-research-shim.py\nnice: 10\nsession_leader: yes\nfd0: /dev/null\nfd1: <H>/rec/ovh-research-shim.py.txt\nfd2: /dev/null\nSigIgn:\t0000000000000007\n",
+   "worker.txt": "argv: \nnice: 15\nsession_leader: yes\nfd0: /dev/null\nfd1: <H>/rec/worker.txt\nfd2: <H>/logs/worker.log\nSigIgn:\t0000000000000007\n"
+  },
+  "slow": true,
+  "stdout": "",
+  "worker_log": "w-out\nw-err\n"
+ },
+ "ensure:throttle_and_shim_up": {
+  "lock_files": [
+   ".worker.lock"
+  ],
+  "rc": 0,
+  "rec": {
+   "keeper.txt": "argv: \nnice: 10\nsession_leader: yes\nfd0: /dev/null\nfd1: <H>/rec/keeper.txt\nfd2: /dev/null\nSigIgn:\t0000000000000007\n",
+   "keyless-proxy.py.txt": "argv: <D>/H/bin/keyless-proxy.py\nnice: 10\nsession_leader: yes\nfd0: /dev/null\nfd1: <H>/rec/keyless-proxy.py.txt\nfd2: /dev/null\nSigIgn:\t0000000000000007\n",
+   "worker.txt": "argv: \nnice: 15\nsession_leader: yes\nfd0: /dev/null\nfd1: <H>/rec/worker.txt\nfd2: <H>/logs/worker.log\nSigIgn:\t0000000000000007\n"
+  },
+  "slow": false,
+  "stdout": "",
+  "worker_log": "w-out\nw-err\n"
+ },
+ "ensure:worker_locked": {
+  "lock_files": [
+   ".worker.lock"
+  ],
+  "rc": 0,
+  "rec": {
+   "keeper.txt": "argv: \nnice: 10\nsession_leader: yes\nfd0: /dev/null\nfd1: <H>/rec/keeper.txt\nfd2: /dev/null\nSigIgn:\t0000000000000007\n"
+  },
+  "slow": false,
+  "stdout": "",
+  "worker_log": null
+ },
+ "ensure:worker_not_executable": {
+  "lock_files": [],
+  "rc": 0,
+  "rec": {
+   "keeper.txt": "argv: \nnice: 10\nsession_leader: yes\nfd0: /dev/null\nfd1: <H>/rec/keeper.txt\nfd2: /dev/null\nSigIgn:\t0000000000000007\n"
+  },
+  "slow": false,
+  "stdout": "",
+  "worker_log": null
+ },
+ "keeper:lock_held": {
+  "exited_early": true,
+  "log": [],
+  "rc": 0,
+  "ssh_calls": [],
+  "stdout": ""
+ },
+ "keeper:restart_after_drop": {
+  "exited_early": false,
+  "log": [
+   "<TS> keeper: tunnel down, starting ssh",
+   "ssh: fake tunnel listening",
+   "<TS> keeper: tunnel up",
+   "<TS> keeper: tunnel down, starting ssh",
+   "ssh: fake tunnel listening",
+   "<TS> keeper: tunnel up"
+  ],
+  "rc": "running",
+  "ssh_calls": [
+   "argv: -o BatchMode=yes -o ConnectTimeout=15 -o ExitOnForwardFailure=yes -o ServerAliveInterval=15 -o ServerAliveCountMax=4 -o TCPKeepAlive=yes -N -L 127.0.0.1:<TP>:localhost:11434 mail\n",
+   "argv: -o BatchMode=yes -o ConnectTimeout=15 -o ExitOnForwardFailure=yes -o ServerAliveInterval=15 -o ServerAliveCountMax=4 -o TCPKeepAlive=yes -N -L 127.0.0.1:<TP>:localhost:11434 mail\n"
+  ],
+  "stdout": ""
+ },
+ "keeper:start_fails": {
+  "exited_early": false,
+  "log": [
+   "<TS> keeper: tunnel down, starting ssh",
+   "ssh: fake failure",
+   "<TS> keeper: start failed, backoff 60s",
+   "<TS> keeper: tunnel down, starting ssh",
+   "ssh: fake failure",
+   "<TS> keeper: start failed, backoff 60s"
+  ],
+  "rc": "running",
+  "ssh_calls": [
+   "argv: -o BatchMode=yes -o ConnectTimeout=15 -o ExitOnForwardFailure=yes -o ServerAliveInterval=15 -o ServerAliveCountMax=4 -o TCPKeepAlive=yes -N -L 127.0.0.1:<TP>:localhost:11434 mail\n",
+   "argv: -o BatchMode=yes -o ConnectTimeout=15 -o ExitOnForwardFailure=yes -o ServerAliveInterval=15 -o ServerAliveCountMax=4 -o TCPKeepAlive=yes -N -L 127.0.0.1:<TP>:localhost:11434 mail\n"
+  ],
+  "stdout": ""
+ },
+ "keeper:start_ok": {
+  "exited_early": false,
+  "log": [
+   "<TS> keeper: tunnel down, starting ssh",
+   "ssh: fake tunnel listening",
+   "<TS> keeper: tunnel up"
+  ],
+  "rc": "running",
+  "ssh_calls": [
+   "argv: -o BatchMode=yes -o ConnectTimeout=15 -o ExitOnForwardFailure=yes -o ServerAliveInterval=15 -o ServerAliveCountMax=4 -o TCPKeepAlive=yes -N -L 127.0.0.1:<TP>:localhost:11434 mail\n"
+  ],
+  "stdout": ""
+ },
+ "keeper:tunnel_up": {
+  "exited_early": false,
+  "log": [],
+  "rc": "running",
+  "ssh_calls": [],
+  "stdout": ""
+ }
+}
